@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  color: #e2e8f0;
+  background-color: #0b1220;
+  /* blueprint grid */
+  background-image:
+    linear-gradient(rgba(30, 58, 95, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 58, 95, 0.35) 1px, transparent 1px);
+  background-size: 28px 28px;
+  min-height: 100vh;
+}
+
+/* number input: hide spinners for a cleaner engineering look */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.3);
+}
